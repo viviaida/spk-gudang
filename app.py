@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("SPK Pemilihan Lokasi Gudang")
+st.title("Aplikasi SPK - Metode SAW")
 st.caption("Metode Simple Additive Weighting")
 
 # Membaca dataset contoh
